@@ -18,6 +18,7 @@ class PugLint(NodeLinter):
 
     cmd = 'pug-lint ${temp_file} ${args}'
     regex = r'^.+?:(?P<line>\d+)(:(?P<col>\d+) | )(?P<message>.+)'
+    column_unit = 'utf16'
     on_stderr = None
     tempfile_suffix = 'pug'
     defaults = {
